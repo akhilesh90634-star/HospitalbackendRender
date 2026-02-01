@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@hospital.com",
+      "password": "admin123",
+      "phoneno": "9000000000",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "superadmin",
+      "email": "superadmin@hospital.com",
+      "password": "super123",
+      "phoneno": "9111111111",
+      "role": "admin"
+    },
+    {
+      "id": "3",
+      "username": "manager",
+      "email": "manager@hospital.com",
+      "password": "manager123",
+      "phoneno": "9222222222",
+      "role": "admin"
+    },
+    {
+      "id": "4",
+      "name": "Amit Sharma",
+      "age": 34,
+      "gender": "Male",
+      "phoneno": "9876543210",
+      "email": "amit@example.com",
+      "password": "amit123",
+      "role": "patient"
+    },
+    {
+      "id": "5",
+      "name": "Priya Verma",
+      "age": 28,
+      "gender": "Female",
+      "phoneno": "9123456780",
+      "email": "priya@example.com",
+      "password": "priya123",
+      "role": "patient"
+    },
+    {
+      "id": "6",
+      "name": "Rohit Singh",
+      "age": 45,
+      "gender": "Male",
+      "phoneno": "9988776655",
+      "email": "rohit@example.com",
+      "password": "rohit123",
+      "role": "patient"
+    },
+    {
+      "id": "7",
+      "name": "Meena Kapoor",
+      "age": 39,
+      "gender": "Female",
+      "phoneno": "9871203456",
+      "email": "meena@example.com",
+      "password": "meena123",
+      "role": "patient"
+    },
+    {
+      "id": "8",
+      "name": "Sanjay Patil",
+      "age": 50,
+      "gender": "Male",
+      "phoneno": "9022334455",
+      "email": "sanjay@example.com",
+      "password": "sanjay123",
+      "role": "patient"
+    },
+    {
+      "id": "9",
+      "name": "Kavita Joshi",
+      "age": 31,
+      "gender": "Female",
+      "phoneno": "9099887766",
+      "email": "kavita@example.com",
+      "password": "kavita123",
+      "role": "patient"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "2",
+      "patientId": 5,
+      "patientName": "Priya Verma",
+      "date": "2025-01-18",
+      "reason": "Headache",
+      "status": "Approved"
+    },
+    {
+      "id": "3",
+      "patientId": 6,
+      "patientName": "Rohit Singh",
+      "date": "2025-01-20",
+      "reason": "Back pain",
+      "status": "Pending"
+    },
+    {
+      "id": "4",
+      "patientId": 7,
+      "patientName": "Meena Kapoor",
+      "date": "2025-01-22",
+      "reason": "Diabetes follow-up",
+      "status": "Approved"
+    },
+    {
+      "id": "5",
+      "patientId": 8,
+      "patientName": "Sanjay Patil",
+      "date": "2025-01-25",
+      "reason": "Chest pain",
+      "status": "Pending"
+    },
+    {
+      "id": "6",
+      "patientId": 9,
+      "patientName": "Kavita Joshi",
+      "date": "2025-01-27",
+      "reason": "Routine checkup",
+      "status": "Approved"
+    },
+    {
+      "id": "8",
+      "patientId": 5,
+      "patientName": "Priya Verma",
+      "date": "2025-02-03",
+      "reason": "Stomach pain",
+      "status": "Rejected"
+    },
+    {
+      "id": "9",
+      "patientId": 6,
+      "patientName": "Rohit Singh",
+      "date": "2025-02-05",
+      "reason": "High blood pressure",
+      "status": "Approved"
+    },
+    {
+      "id": "10",
+      "patientId": 7,
+      "patientName": "Meena Kapoor",
+      "date": "2025-02-07",
+      "reason": "Thyroid consultation",
+      "status": "Pending"
+    }
+  ]
+}
